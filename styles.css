@@ -1,0 +1,33 @@
+/* styles.css
+   Responsive Aravalli background applied to body for mobile and desktop.
+   Image is loaded from Unsplash source (https://source.unsplash.com) using query terms.
+   If you want a specific static image file, I can download and add it to the repo instead.
+*/
+
+body {
+  background-image: url(https://img.freepik.com/premium-photo/landscape-aravalli-hills-granite-mountains-rajasthan-india_792070-1060.jpg?w=2000);
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* subtle overlay to improve text readability */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.12);
+  pointer-events: none;
+}
+
+/* small readability helpers */
+h1, h2, p, li, .btn {
+  text-shadow: 0 1px 2px rgba(0,0,0,0.6);
+}
+section {
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+}

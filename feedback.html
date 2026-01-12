@@ -1,0 +1,45 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <title>www.savearavalli.com - Feedback</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            margin: 10px 5px;
+            background-color: #aaf106;
+            color: #000;
+            text-decoration: none;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: bold;
+            transition: background-color 0.3s ease;
+        }
+        .btn:hover {
+            background-color: #05d96e;
+        }
+    </style>
+</head>
+<body>
+    <h1>Feedback</h1>
+    <p>We value your feedback on our website and the information provided about the Aravalli Ranges. Please share your thoughts, suggestions, or any additional information you would like to see included.</p>
+    <form id="feedbackForm" action="#" method="post">
+        <label for="name">Name:</label><br>
+        <input type="text" id="name" name="name" required><br><br>
+        
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+        
+        <label for="comments">Comments:</label><br>
+        <textarea id="comments" name="comments" rows="4" cols="50" required></textarea><br><br>
+        
+        <button type="button" id="submitBtn" class="btn">Submit Feedback</button>
+    </form>
+    <p><a href="Index.html" class="btn">Back to Home</a></p>
+    <script src="script.js"></script>
+
+</body>
+</html>
